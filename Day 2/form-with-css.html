@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form with CSS Styling</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Registration Form</h1>
+        <p>Please fill out all the fields below:</p>
+
+        <form action="#" method="post">
+            
+            <div class="form-section">
+                <div class="section-title">Personal Information</div>
+                
+                <!-- Text Input -->
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+
+                <!-- Email Input -->
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+
+                <!-- Password Input -->
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password">
+
+                <!-- Number Input -->
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" min="1" max="120" placeholder="Enter your age">
+
+                <!-- Date Input -->
+                <label for="birthdate">Date of Birth:</label>
+                <input type="date" id="birthdate" name="birthdate">
+            </div>
+
+            <div class="form-section">
+                <div class="section-title">Contact Information</div>
+                
+                <!-- Tel Input -->
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+                <!-- URL Input -->
+                <label for="website">Personal Website:</label>
+                <input type="url" id="website" name="website" placeholder="https://example.com">
+
+                <!-- Select Dropdown -->
+                <label for="country">Country:</label>
+                <select id="country" name="country">
+                    <option value="">--Select a country--</option>
+                    <option value="usa">United States</option>
+                    <option value="canada">Canada</option>
+                    <option value="uk">United Kingdom</option>
+                    <option value="australia">Australia</option>
+                    <option value="germany">Germany</option>
+                    <option value="france">France</option>
+                    <option value="japan">Japan</option>
+                </select>
+            </div>
+
+            <div class="form-section">
+                <div class="section-title">Personal Preferences</div>
+                
+                <!-- Radio Buttons -->
+                <label>Gender:</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="male">Male</label>
+                    <label><input type="radio" name="gender" value="female">Female</label>
+                    <label><input type="radio" name="gender" value="other">Other</label>
+                </div>
+
+                <!-- Checkboxes -->
+                <label>Hobbies (select all that apply):</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="hobbies" value="reading">Reading</label>
+                    <label><input type="checkbox" name="hobbies" value="sports">Sports</label>
+                    <label><input type="checkbox" name="hobbies" value="music">Music</label>
+                    <label><input type="checkbox" name="hobbies" value="travel">Travel</label>
+                </div>
+
+                <!-- Range Input -->
+                <div class="range-container">
+                    <label for="experience">Years of Experience (0-20):</label>
+                    <input type="range" id="experience" name="experience" min="0" max="20" value="0">
+                    <span class="range-value"><span id="experience-value">0</span> years</span>
+                </div>
+
+                <!-- Color Input -->
+                <label for="favorite-color">Favorite Color:</label>
+                <input type="color" id="favorite-color" name="favorite-color" value="#ff0000">
+            </div>
+
+            <div class="form-section">
+                <div class="section-title">Additional Information</div>
+                
+                <!-- File Input -->
+                <label for="profile-picture">Profile Picture:</label>
+                <input type="file" id="profile-picture" name="profile-picture" accept="image/*">
+
+                <!-- Textarea -->
+                <label for="bio">Tell us about yourself:</label>
+                <textarea id="bio" name="bio" rows="4" placeholder="Write a brief bio about yourself..."></textarea>
+            </div>
+
+            <!-- Hidden Input -->
+            <input type="hidden" name="form-id" value="registration-form">
+
+            <!-- Submit and Reset Buttons -->
+            <div class="button-container">
+                <input type="submit" value="Submit Registration">
+                <input type="reset" value="Clear Form">
+            </div>
+
+        </form>
+    </div>
+
+    <script>
+        // Update range value display
+        const experienceRange = document.getElementById('experience');
+        const experienceValue = document.getElementById('experience-value');
+        
+        experienceRange.addEventListener('input', function() {
+            experienceValue.textContent = this.value;
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form with Multiple Input Types</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <p>Please fill out all the fields below:</p>
+
+    <form action="#" method="post">
+        
+        <!-- Text Input -->
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name"><br><br>
+
+        <!-- Email Input -->
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+        <!-- Password Input -->
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" placeholder="Enter your password"><br><br>
+
+        <!-- Number Input -->
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age" min="1" max="120" placeholder="Enter your age"><br><br>
+
+        <!-- Date Input -->
+        <label for="birthdate">Date of Birth:</label><br>
+        <input type="date" id="birthdate" name="birthdate"><br><br>
+
+        <!-- Tel Input -->
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number"><br><br>
+
+        <!-- URL Input -->
+        <label for="website">Personal Website:</label><br>
+        <input type="url" id="website" name="website" placeholder="https://example.com"><br><br>
+
+        <!-- Radio Buttons -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+
+        <!-- Checkboxes -->
+        <label>Hobbies (select all that apply):</label><br>
+        <input type="checkbox" id="reading" name="hobbies" value="reading">
+        <label for="reading">Reading</label><br>
+        <input type="checkbox" id="sports" name="hobbies" value="sports">
+        <label for="sports">Sports</label><br>
+        <input type="checkbox" id="music" name="hobbies" value="music">
+        <label for="music">Music</label><br>
+        <input type="checkbox" id="travel" name="hobbies" value="travel">
+        <label for="travel">Travel</label><br><br>
+
+        <!-- Select Dropdown -->
+        <label for="country">Country:</label><br>
+        <select id="country" name="country">
+            <option value="">--Select a country--</option>
+            <option value="usa">United States</option>
+            <option value="canada">Canada</option>
+            <option value="uk">United Kingdom</option>
+            <option value="australia">Australia</option>
+            <option value="germany">Germany</option>
+            <option value="france">France</option>
+            <option value="japan">Japan</option>
+        </select><br><br>
+
+        <!-- Range Input -->
+        <label for="experience">Years of Experience (0-20):</label><br>
+        <input type="range" id="experience" name="experience" min="0" max="20" value="0">
+        <span id="experience-value">0</span> years<br><br>
+
+        <!-- Color Input -->
+        <label for="favorite-color">Favorite Color:</label><br>
+        <input type="color" id="favorite-color" name="favorite-color" value="#ff0000"><br><br>
+
+        <!-- File Input -->
+        <label for="profile-picture">Profile Picture:</label><br>
+        <input type="file" id="profile-picture" name="profile-picture" accept="image/*"><br><br>
+
+        <!-- Textarea -->
+        <label for="bio">Tell us about yourself:</label><br>
+        <textarea id="bio" name="bio" rows="4" cols="50" placeholder="Write a brief bio about yourself..."></textarea><br><br>
+
+        <!-- Hidden Input -->
+        <input type="hidden" name="form-id" value="registration-form">
+
+        <!-- Submit and Reset Buttons -->
+        <input type="submit" value="Submit Registration">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>

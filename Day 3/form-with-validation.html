@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form with CSS Styling and JavaScript Validation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Registration Form</h1>
+        <p>Please fill out all the fields below:</p>
+
+        <div class="success-message" id="success-message">
+            Form submitted successfully! All validations passed.
+        </div>
+
+        <form action="#" method="post" id="registrationForm">
+            
+            <div class="form-section">
+                <div class="section-title">Personal Information</div>
+                
+                <!-- Text Input -->
+                <label for="fullname">Full Name: <span style="color: red;">*</span></label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+                <span class="error-message" id="fullname-error"></span>
+
+                <!-- Email Input -->
+                <label for="email">Email Address: <span style="color: red;">*</span></label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+                <span class="error-message" id="email-error"></span>
+
+                <!-- Password Input -->
+                <label for="password">Password: <span style="color: red;">*</span></label>
+                <input type="password" id="password" name="password" placeholder="Enter your password">
+                <span class="error-message" id="password-error"></span>
+
+                <!-- Number Input -->
+                <label for="age">Age: <span style="color: red;">*</span></label>
+                <input type="number" id="age" name="age" min="1" max="120" placeholder="Enter your age">
+                <span class="error-message" id="age-error"></span>
+
+                <!-- Date Input -->
+                <label for="birthdate">Date of Birth: <span style="color: red;">*</span></label>
+                <input type="date" id="birthdate" name="birthdate">
+                <span class="error-message" id="birthdate-error"></span>
+            </div>
+
+            <div class="form-section">
+                <div class="section-title">Contact Information</div>
+                
+                <!-- Tel Input -->
+                <label for="phone">Phone Number: <span style="color: red;">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                <span class="error-message" id="phone-error"></span>
+
+                <!-- URL Input -->
+                <label for="website">Personal Website:</label>
+                <input type="url" id="website" name="website" placeholder="https://example.com">
+                <span class="error-message" id="website-error"></span>
+
+                <!-- Select Dropdown -->
+                <label for="country">Country: <span style="color: red;">*</span></label>
+                <select id="country" name="country">
+                    <option value="">--Select a country--</option>
+                    <option value="usa">United States</option>
+                    <option value="canada">Canada</option>
+                    <option value="uk">United Kingdom</option>
+                    <option value="australia">Australia</option>
+                    <option value="germany">Germany</option>
+                    <option value="france">France</option>
+                    <option value="japan">Japan</option>
+                </select>
+                <span class="error-message" id="country-error"></span>
+            </div>
+
+            <div class="form-section">
+                <div class="section-title">Personal Preferences</div>
+                
+                <!-- Radio Buttons -->
+                <label>Gender: <span style="color: red;">*</span></label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="male">Male</label>
+                    <label><input type="radio" name="gender" value="female">Female</label>
+                    <label><input type="radio" name="gender" value="other">Other</label>
+                </div>
+                <span class="error-message" id="gender-error"></span>
+
+                <!-- Checkboxes -->
+                <label>Hobbies (select at least one): <span style="color: red;">*</span></label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="hobbies" value="reading">Reading</label>
+                    <label><input type="checkbox" name="hobbies" value="sports">Sports</label>
+                    <label><input type="checkbox" name="hobbies" value="music">Music</label>
+                    <label><input type="checkbox" name="hobbies" value="travel">Travel</label>
+                </div>
+                <span class="error-message" id="hobbies-error"></span>
+
+                <!-- Range Input -->
+                <div class="range-container">
+                    <label for="experience">Years of Experience (0-20):</label>
+                    <input type="range" id="experience" name="experience" min="0" max="20" value="0">
+                    <span class="range-value"><span id="experience-value">0</span> years</span>
+                </div>
+
+                <!-- Color Input -->
+                <label for="favorite-color">Favorite Color:</label>
+                <input type="color" id="favorite-color" name="favorite-color" value="#ff0000">
+            </div>
+
+            <div class="form-section">
+                <div class="section-title">Additional Information</div>
+                
+                <!-- File Input -->
+                <label for="profile-picture">Profile Picture:</label>
+                <input type="file" id="profile-picture" name="profile-picture" accept="image/*">
+                <span class="error-message" id="profile-picture-error"></span>
+
+                <!-- Textarea -->
+                <label for="bio">Tell us about yourself: <span style="color: red;">*</span></label>
+                <textarea id="bio" name="bio" rows="4" placeholder="Write a brief bio about yourself..."></textarea>
+                <span class="error-message" id="bio-error"></span>
+            </div>
+
+            <!-- Hidden Input -->
+            <input type="hidden" name="form-id" value="registration-form">
+
+            <!-- Submit and Reset Buttons -->
+            <div class="button-container">
+                <input type="submit" value="Submit Registration">
+                <input type="reset" value="Clear Form">
+            </div>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
